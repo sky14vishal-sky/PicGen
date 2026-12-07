@@ -1,0 +1,7 @@
+{
+  "id": "cinematic",
+  "name": "Cinematic",
+  "description": "Film still: dramatic light, grain, color grading.",
+  "suffix": "cinematic still, dramatic lighting, film grain, color graded, wide composition",
+  "negative": "flat lighting, low contrast, snapshot, blurry"
+}

@@ -1,0 +1,25 @@
+# App build output (contains machine-specific launcher paths)
+dist/
+*.app
+
+# Runtime output
+outputs/
+*.log
+*.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Engine and models are intentionally OUTSIDE this app/repo
+sd.cpp/
+models/
+engine/
+
+# macOS
+.DS_Store
+._*

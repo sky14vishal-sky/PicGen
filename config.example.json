@@ -1,0 +1,48 @@
+{
+  "engine": "sdcpp",
+  "engines": {
+    "sdcpp": {
+      "type": "sdcpp",
+      "label": "stable-diffusion.cpp",
+      "dir": "~/stable-diffusion.cpp",
+      "server_url": "http://127.0.0.1:1234",
+      "autostart": true,
+      "startup_timeout": 180,
+      "recipe": "z-image-turbo",
+      "models": {
+        "diffusion_model": "diffusion_models/z_image_turbo-Q4_K.gguf",
+        "llm": "text_encoders/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+        "vae": "vae/ae.safetensors"
+      },
+      "startup_args": ["--cfg-scale", "1.0"]
+    }
+  },
+  "local_models": {
+    "diffusion_models": [
+      "diffusion_models/z_image_turbo-Q4_K.gguf"
+    ],
+    "text_encoders": [
+      "text_encoders/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+    ],
+    "vae": [
+      "vae/ae.safetensors"
+    ]
+  },
+  "ui": {
+    "skill": "realistic",
+    "apply_skill": true,
+    "size": [512, 512],
+    "steps": 9,
+    "cfg": 1.0,
+    "seed": -1,
+    "strength": 0.6,
+    "negative": "low quality, worst quality, blurry",
+    "negative_history": [
+      "low quality, worst quality, blurry"
+    ]
+  },
+  "paths": {
+    "outputs": "~/Pictures/PicGen",
+    "user_skills": "~/.config/picgen/skills"
+  }
+}

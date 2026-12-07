@@ -1,0 +1,7 @@
+{
+  "id": "anime",
+  "name": "Anime",
+  "description": "Anime key visual with clean lines and vivid color.",
+  "suffix": "anime key visual, clean line art, vibrant colors, detailed background",
+  "negative": "photorealistic, 3d render, photo, noisy, muted colors"
+}

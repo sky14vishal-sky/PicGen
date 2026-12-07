@@ -1,0 +1,7 @@
+{
+  "id": "realistic",
+  "name": "Realistic",
+  "description": "Photographic look: natural light, real textures, fine detail.",
+  "suffix": "photorealistic, natural lighting, lifelike textures, shallow depth of field, fine detail",
+  "negative": "cartoon, illustration, painting, cgi, plastic skin, oversaturated"
+}
