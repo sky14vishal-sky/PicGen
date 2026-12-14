@@ -118,7 +118,7 @@ PicGen/                         app source only (safe to publish)
 ~/.config/picgen/skills/        optional extra skills
 ~/Pictures/PicGen/              PNGs + JSON metadata
 ~/.cache/picgen/engine.log      engine stdout/stderr
-~/AI-Workspace/.../sd.cpp       engine + models (outside the repo)
+~/path/to/sd.cpp                engine + models (outside the repo)
 ```
 
 Each saved image has a sidecar JSON with the prompt, negative prompt, skill,

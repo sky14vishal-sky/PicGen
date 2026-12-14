@@ -21,22 +21,21 @@ Local, offline image generation with a small native desktop app.
 
 The app itself is a few megabytes. There is no bundled engine, model or venv.
 
-## Quick start (this machine)
+## Quick start
 
-The engine already lives at
-`~/AI-Workspace/01-AI-Projects/Image-Generation/sd.cpp` and PicGen detects it
-automatically. Run from the repo:
+The engine lives outside this repo (any `stable-diffusion.cpp` build with
+`sd-server`). Point PicGen at it once via the settings gear, or let it look in
+the usual places. Run from the repo with a Python 3.10+ that has PyQt6:
 
 ```sh
-/Users/sky14/AI-Workspace/01-AI-Projects/mirage-vlm/.venv/bin/python -m picgen
+python -m picgen
 ```
 
 Or build the macOS app once:
 
 ```sh
 # use an existing Python that has PyQt6
-PICGEN_PYTHON=/Users/sky14/AI-Workspace/01-AI-Projects/mirage-vlm/.venv/bin/python \
-  /Users/sky14/AI-Workspace/01-AI-Projects/mirage-vlm/.venv/bin/python tools/build_app.py
+PICGEN_PYTHON=/path/to/python /path/to/python tools/build_app.py
 
 open dist/PicGen.app
 ```
@@ -60,7 +59,7 @@ PicGen/                  app source only (safe to push to GitHub)
 ~/.config/picgen/config.json    your machine paths (not committed)
 ~/Pictures/PicGen/              generated + upscaled PNGs with JSON sidecars
 ~/.cache/picgen/engine.log      engine stdout/stderr
-~/AI-Workspace/.../sd.cpp       engine + models (outside repo)
+~/path/to/sd.cpp                engine + models (outside repo)
 ```
 
 ## Configuration
@@ -74,7 +73,7 @@ engine. The important parts:
   "engines": {
     "sdcpp": {
       "type": "sdcpp",
-      "dir": "~/AI-Workspace/01-AI-Projects/Image-Generation/sd.cpp",
+      "dir": "~/path/to/sd.cpp",
       "server_url": "http://127.0.0.1:1234",
       "autostart": true,
       "recipe": "z-image-turbo",
@@ -227,20 +226,11 @@ tools/make_dmg.sh
 It packages the built app only — no engine, models, venv or repo sources.
 It is never run automatically.
 
-## Uploading to GitHub later
+## Repository
 
-The repo deliberately contains no engine, models, outputs, venv or built app.
-`.gitignore` already covers them. When you are ready:
-
-```sh
-cd /Users/sky14/AI-Workspace/01-AI-Projects/PicGen/PicGen
-git init
-git add .
-git commit -m "PicGen: local image generation with reference editing"
-# then add your remote and push
-```
-
-No git commands have been run for you.
+The repo deliberately contains no engine, models, outputs, venv or built app —
+`.gitignore` covers all of them. Clone, point the settings at your local engine
+and models, and run.
 
 ## Notes and limits
 
