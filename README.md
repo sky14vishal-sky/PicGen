@@ -28,15 +28,15 @@ The engine already lives at
 automatically. Run from the repo:
 
 ```sh
-/Users/sky14/AI-Workspace/mirage-vlm/.venv/bin/python -m picgen
+/Users/sky14/AI-Workspace/01-AI-Projects/mirage-vlm/.venv/bin/python -m picgen
 ```
 
 Or build the macOS app once:
 
 ```sh
 # use an existing Python that has PyQt6
-PICGEN_PYTHON=/Users/sky14/AI-Workspace/mirage-vlm/.venv/bin/python \
-  /Users/sky14/AI-Workspace/mirage-vlm/.venv/bin/python tools/build_app.py
+PICGEN_PYTHON=/Users/sky14/AI-Workspace/01-AI-Projects/mirage-vlm/.venv/bin/python \
+  /Users/sky14/AI-Workspace/01-AI-Projects/mirage-vlm/.venv/bin/python tools/build_app.py
 
 open dist/PicGen.app
 ```
@@ -233,7 +233,7 @@ The repo deliberately contains no engine, models, outputs, venv or built app.
 `.gitignore` already covers them. When you are ready:
 
 ```sh
-cd /Users/sky14/AI-Projects/PicGen
+cd /Users/sky14/AI-Workspace/01-AI-Projects/PicGen/PicGen
 git init
 git add .
 git commit -m "PicGen: local image generation with reference editing"

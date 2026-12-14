@@ -23,3 +23,6 @@ engine/
 # macOS
 .DS_Store
 ._*
+
+# PyInstaller/py2app build dir
+build/

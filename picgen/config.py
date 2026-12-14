@@ -13,7 +13,7 @@ import os
 from pathlib import Path
 
 APP_NAME = "PicGen"
-REPO_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = Path(os.environ.get("PICGEN_ROOT") or (Path(__file__).resolve().parent.parent))
 
 CONFIG_PATH = Path(
     os.environ.get(
